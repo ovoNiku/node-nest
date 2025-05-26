@@ -2,6 +2,10 @@
 
 https://nest.nodejs.cn/
 
+https://docs.nestjs.com/
+
+使用前请先阅读文档!
+
 ## 安装
 
 ```bash
