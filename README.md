@@ -14,7 +14,7 @@ $ npm install
 # development
 $ npm run start
 
-# watch mode 监听模式
+# watch mode 监听模式  开发用这个模拟!!!
 $ npm run start:dev
 
 # production mode 生产模式

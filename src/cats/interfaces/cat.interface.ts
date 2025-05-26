@@ -1,5 +1,6 @@
 export interface Cat {
-    name: string;
-    age: number;
-    breed: string;
+    // 定义的数据对象接口
+    name: string
+    age: number 
+    breed: string
   }

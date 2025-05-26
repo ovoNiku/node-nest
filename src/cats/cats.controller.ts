@@ -1,7 +1,7 @@
-import { Body, Controller, Post, Get } from '@nestjs/common';
-import { Cat } from 'src/cats/interfaces/cat.interface';
-import { CatsService } from './cats.service';
-import { CreateCatDto } from './dto/create-cat.dto';
+import { Body, Controller, Post, Get } from '@nestjs/common'
+import { Cat } from 'src/cats/interfaces/cat.interface'
+import { CatsService } from './cats.service'
+import { CreateCatDto } from './dto/create-cat.dto'
 
 @Controller('cats')
 export class CatsController {
@@ -13,11 +13,11 @@ export class CatsController {
   
     @Post()
     async create(@Body() createCatDto: CreateCatDto) {
-      this.catsService.create(createCatDto);
+      this.catsService.create(createCatDto)
     }
   
     @Get()
     async findAll(): Promise<Cat[]> {
-      return this.catsService.findAll();
+      return this.catsService.findAll()
     }
   }
